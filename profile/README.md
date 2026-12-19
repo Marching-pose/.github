@@ -77,13 +77,13 @@ Akun pelanggan bisa dibuat sendiri melalui halaman **Daftar** di website. Akun d
 
 ## Tim
 
-| Nama | Peran |
-|---|---|
-| Nisa Athifah As Sodri | AI Full-Stack Developer |
-| Ashfan Dafa Hibrizi | AI Full-Stack Developer |
-| Auralia Zalsabillah | AI Full-Stack Developer |
-| Arifin Ihsan Nugroho | Data Science Specialist |
-| Arundaya Xenia Naurachmawan | Data Science Specialist |
-| Halimah Ahmad Nuraini | Next-Gen AI Engineer |
+| Nama | Peran | ID students
+|---|---|---|
+| Nisa Athifah As Sodri | AI Full-Stack Developer | FS183B6X1382
+| Ashfan Dafa Hibrizi | AI Full-Stack Developer | FS183B6Y0271
+| Auralia Zalsabillah | AI Full-Stack Developer | FS323B6X0287
+| Arifin Ihsan Nugroho | Data Science Specialist | DS183B6Y0241
+| Arundaya Xenia Naurachmawan | Data Science Specialist | DS183B6X0255
+| Halimah Ahmad Nuraini | Next-Gen AI Engineer | AE183B6X0704
 
 Terima kasih kepada **Marching Pose** sebagai mitra UMKM, serta **Asah**, **Dicoding**, dan **GoTo**.
